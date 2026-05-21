@@ -1,0 +1,13 @@
+Todo App Started
+All  Todos:
+[
+  { id: 1, title: 'Learn Typescript', completed: false },
+  { id: 2, title: 'Learn Javascript', completed: false }
+]
+After Completing Todo 1:
+[
+  { id: 1, title: 'Learn Typescript', completed: true },
+  { id: 2, title: 'Learn Javascript', completed: false }
+]
+After Removing Todo 2:
+[ { id: 1, title: 'Learn Typescript', completed: true } ]
